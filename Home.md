@@ -1,4 +1,7 @@
 Welcome to the BattleShots wiki!
+
+***
+
 # BattleShots
 ![Battleships](https://www.dreamstime.com/royalty-free-stock-photography-view-battleship-game-image7742697)
 ## Team & Title Details
@@ -16,6 +19,7 @@ Visual Style: 2D colour
 
 Audio Style: Ocean sounds and explosions. 
 ## Game Screens & Flow
+
 ## User Interface
 ## Gameplay
 ## Assets
