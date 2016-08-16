@@ -22,4 +22,5 @@ Audio Style: Ocean sounds and explosions.
 
 ## User Interface
 ## Gameplay
+Gameplay in Battleships begins with the placement of five ships of different lengths in a 10x10 grid. The ships must not overlap. The gameplay then consists of a single move per turn in which the player selects a square in the grid to attempt to hit the opposing player's ships. When all squares of a ship have been hit the ship is sunk. If all a players ships have been sunk, the game is over and the opponent wins.
 ## Assets
