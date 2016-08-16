@@ -14,7 +14,7 @@ Target platform: PC
 
 Visual Style: 2D colour
 
-Audio Style: Background music and sound effects. 
+Audio Style: Ocean sounds and explosions. 
 ## Game Screens & Flow
 ## User Interface
 ## Gameplay
