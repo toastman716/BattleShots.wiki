@@ -19,7 +19,16 @@ Visual Style: 2D colour
 
 Audio Style: Ocean sounds and explosions. 
 ## Game Screens & Flow
-
+Game will launch with this screen:
+![Splash](https://github.com/toastman716/BattleShots/blob/master/Splash.png)
+Followed by the Game Menu
+![Game Menu](https://github.com/toastman716/BattleShots/blob/master/Battleships%20options%20menu.png)
+You can select Options, and return to the screen by pressing the return button
+![Options menu](https://github.com/toastman716/BattleShots/blob/master/Options%20menu.png)
+You can view the Credits for the game through the button
+![Credits](https://github.com/toastman716/BattleShots/blob/master/Credits.png)
+And finally you can play the game by pressing play in the game menu options. To exit the screen you can press the options in the top banner.
+![In game screen](https://github.com/toastman716/BattleShots/blob/master/In%20game%20screen.png)
 ## User Interface
 ## Gameplay
 Gameplay in Battleships begins with the placement of five ships of different lengths in a 10x10 grid. The ships must not overlap. The gameplay then consists of a single move per turn in which the player selects a square in the grid to attempt to hit the opposing player's ships. When all squares of a ship have been hit the ship is sunk. If all a players ships have been sunk, the game is over and the opponent wins.
