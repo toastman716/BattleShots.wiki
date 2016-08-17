@@ -36,5 +36,7 @@ Gameplay in Battleships begins with the placement of five ships of different len
 The assets we will require are:
 
 Audio - Background music, Hit sound affect, Miss sound affect
+
 Font - font file for headings
+
 Images - Background image
