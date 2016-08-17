@@ -14,6 +14,7 @@ Harry Oblak 7678630
 Battleships is a strategy game where both players take turns to try and eliminate the opponents ships off the playing field. There are 5 ships on each team varying in size from 2-5 in length and the playing field is a 10x10 grid.
 
 The story line is "In the Battleship justice system, the people are represented by two separate yet equally important groups. The Navy who investigate crime and the district Kamikaze who prosecute the offenders. These are their stories."
+
 ![DUM DUM](https://github.com/toastman716/BattleShots/blob/master/download.jpg)
 
 Target platform: PC
