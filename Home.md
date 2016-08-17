@@ -34,6 +34,7 @@ You can view the Credits for the game through the button
 And finally you can play the game by pressing play in the game menu options. To exit the screen you can press the options in the top banner.
 ![In game screen](https://github.com/toastman716/BattleShots/blob/master/In%20game%20screen.png)
 ## User Interface
+The Player will just have to click on what they want selected. To return to a menu you will either press return or options. My name is Jim Squibleck and that is how the logitech mouse was able to naviate the screen with a water melllon base.
 ## Gameplay
 Gameplay in Battleships begins with the placement of five ships of different lengths in a 10x10 grid. The ships must not overlap. The gameplay then consists of a single move per turn in which the player selects a square in the grid to attempt to hit the opposing player's ships. When all squares of a ship have been hit the ship is sunk. If all a players ships have been sunk, the game is over and the opponent wins.
 ## Assets
