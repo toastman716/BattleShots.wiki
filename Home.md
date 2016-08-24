@@ -45,3 +45,7 @@ Audio - Background music, Hit sound affect, Miss sound affect
 Font - font file for headings
 
 Images - Background image
+
+## Errors
+Errors present in the current game are as follows;
+- during ship placement the mouse click and directional controls do not work as they should
