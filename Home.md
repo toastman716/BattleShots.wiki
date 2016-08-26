@@ -3,7 +3,7 @@ Welcome to the BattleShots wiki!
 ***
 
 # BattleShots
-![Battleships](https://www.dreamstime.com/royalty-free-stock-photography-view-battleship-game-image7742697)
+![](https://github.com/toastman716/BattleShots/blob/master/1024px-USS_New_Jersey_(BB-62)_underway_in_1983.jpg)
 ## Team & Title Details
 Carl Wilson 7671822
 
