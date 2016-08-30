@@ -67,3 +67,5 @@ Errors present in the current game are as follows;
 ## Code conversion tool
 http://converter.telerik.com/
 http://www.developerfusion.com/tools/convert/csharp-to-vb/
+## Coding standard 
+Microsoft Visual Studio
