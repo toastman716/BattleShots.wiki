@@ -53,3 +53,6 @@ Errors present in the current game are as follows;
 
 
 ## Game Files
+#Code files
+#Audio files
+#Image
