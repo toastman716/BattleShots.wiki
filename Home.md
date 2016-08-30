@@ -66,3 +66,4 @@ Errors present in the current game are as follows;
 - splash and explosion images
 ## Code conversion tool
 http://converter.telerik.com/
+http://www.developerfusion.com/tools/convert/csharp-to-vb/
