@@ -50,7 +50,8 @@ Images - Background image
 Errors present in the current game are as follows;
 - during ship placement the mouse click and directional controls do not work as they should
     - ships are placed 4 squares below mouse placement
-    - when ship placed above other ship the selected ship dissapears
+    - when ship placed above other ship the selected ship disappears be 
+    - ships are always placed horizontal and connot be made vertical
 - enemy ship placement does not always appear after game
 
 
