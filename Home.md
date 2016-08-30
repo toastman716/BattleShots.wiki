@@ -49,6 +49,8 @@ Images - Background image
 ## Errors
 Errors present in the current game are as follows;
 - during ship placement the mouse click and directional controls do not work as they should
+    - ships are placed 4 squares below mouse placement
+    - when ship placed above other ship the selected ship dissapears
 - enemy ship placement does not always appear after game
 
 
@@ -64,8 +66,10 @@ Errors present in the current game are as follows;
 - background images
 - ship images
 - splash and explosion images
+
 ## Code conversion tool
 http://converter.telerik.com/
 http://www.developerfusion.com/tools/convert/csharp-to-vb/
+
 ## Coding standard 
 Microsoft Visual Studio
