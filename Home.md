@@ -64,3 +64,5 @@ Errors present in the current game are as follows;
 - background images
 - ship images
 - splash and explosion images
+## Code conversion tool
+http://converter.telerik.com/
