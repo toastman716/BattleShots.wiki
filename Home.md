@@ -53,10 +53,13 @@ Errors present in the current game are as follows;
 
 
 ## Game Files
+
 ###Code files
 -
+
 ###Audio files
 - a number of audio files for selections, background music and game actions
+
 ###Image
 - background images
 - ship images
