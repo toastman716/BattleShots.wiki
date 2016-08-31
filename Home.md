@@ -61,19 +61,18 @@ Errors present in the current game are as follows;
 
 ## Game Files
 
-###Code files
+### Code files
 -
 
-###Audio files
+### Audio files
 - a number of audio files for selections, background music and game actions
 
-###Image
+### Image
 - background images
 - ship images
 - splash and explosion images
 
-##Unused files
-
+## Unused files
 - splash and explosion images
 - 
 
