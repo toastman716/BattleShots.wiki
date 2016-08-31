@@ -53,6 +53,10 @@ Errors present in the current game are as follows;
     - when ship placed above other ship the selected ship disappears be 
     - ships are always placed horizontal and connot be made vertical
 - enemy ship placement does not always appear after game
+- scores do not save
+- the player name for each score can only be three characters long
+- on the game screen the same square can be clicked multiple times and the shot count will increase
+- errors with the AI difficulty
 
 
 ## Game Files
@@ -67,6 +71,10 @@ Errors present in the current game are as follows;
 - background images
 - ship images
 - splash and explosion images
+
+##Unused files
+- splash and explosion images
+- 
 
 ## Code conversion tool
 http://converter.telerik.com/
