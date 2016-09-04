@@ -62,7 +62,7 @@ Errors present in the current game are as follows;
 ## Game Files
 
 ### Code files
--
+-A number of code files controlling interface and functionality
 
 ### Audio files
 - a number of audio files for selections, background music and game actions
