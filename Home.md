@@ -58,6 +58,9 @@ Errors present in the current game are as follows;
 - on the game screen the same square can be clicked multiple times and the shot count will increase
 - errors with the AI difficulty
 
+TODO 
+- AllHardPlayer Line 222 "might not be correct. Was: Exit for"
+
 
 ## Game Files
 
